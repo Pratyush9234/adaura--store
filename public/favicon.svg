@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e5c78d" />
+      <stop offset="55%" stop-color="#c59b5f" />
+      <stop offset="100%" stop-color="#8b6530" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#12100e" />
+  <rect x="3" y="3" width="58" height="58" rx="11" fill="none" stroke="url(#goldGrad)" stroke-width="1.2" opacity="0.45" />
+  <!-- Stylized A -->
+  <path d="M32 13L18 49h5.4l3.3-9h10.6l3.3 9H46L32 13zm-3.6 22.2L32 25l3.6 10.2h-7.2z" fill="url(#goldGrad)" />
+  <!-- Diagonal Sword Crossing A -->
+  <path d="M16.5 18.5l3.8-3.8 1.5 1.5-1.2 1.2 26.8 26.8 1.4 3.4-3.4-1.4-26.8-26.8-1.2 1.2-1.5-1.5z" fill="#f3dcb0" />
+  <path d="M14.5 22.5l8-8" stroke="url(#goldGrad)" stroke-width="2.1" stroke-linecap="round" />
+</svg>

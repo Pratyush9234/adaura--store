@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aduara.vercel.app/sitemap.xml
